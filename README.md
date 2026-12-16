@@ -4,8 +4,8 @@
 > [!IMPORTANT]
 > **Page Builder is in maintenance: it gets bug fixes and security fixes only.** New features go into [Site Builder](https://github.com/VirtoCommerce/vc-module-site-builder), which replaces Page Builder. Site Builder uses Page Builder's database as it is, so pages carry over; the two modules cannot be installed together.
 >
-> * [Moving from Page Builder to Site Builder](https://github.com/VirtoCommerce/vc-module-site-builder/blob/dev/docs/admin/switch-from-page-builder.md)
-> * [Staying on Page Builder for now](https://github.com/VirtoCommerce/vc-module-site-builder/blob/dev/docs/admin/stay-on-page-builder.md): what support Page Builder gets, and how to keep platform and storefront updates from moving a store to Site Builder.
+> * [Moving from Page Builder to Site Builder](https://github.com/VirtoCommerce/vc-module-site-builder/blob/dev/docs/switch-from-page-builder.md)
+> * [Staying on Page Builder for now](https://github.com/VirtoCommerce/vc-module-site-builder/blob/dev/docs/stay-on-page-builder.md): what support Page Builder gets, and how to keep platform and storefront updates from moving a store to Site Builder.
 
 The Page Builder allows creating ecommerce pages from blocks and editing them using a visual editor.
 
