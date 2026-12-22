@@ -7,6 +7,8 @@
     <PackageReference Include="VirtoCommerce.ContentModule.Data" Version="3.1003.0" />
     <PackageReference Include="VirtoCommerce.Platform.Data" Version="3.1039.26" />
     <PackageReference Include="VirtoCommerce.Platform.Security" Version="3.1039.26" />
+    <!-- Transitive override: ContentModule.Data brings YamlDotNet 16.3.0 (CVE-2026-142212, GHSA-r5w3-c3gf-w53h). -->
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
     <!-- Override vulnerable transitive version from Hangfire.MySqlStorage via VirtoCommerce.ContentModule.Data (GHSA-473q-m89c-ghf8) -->
     <PackageReference Include="MySqlConnector" Version="2.6.2" />
   </ItemGroup>
