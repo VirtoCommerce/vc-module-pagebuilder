@@ -5,8 +5,8 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="VirtoCommerce.ContentModule.Data" Version="3.1003.0" />
-    <PackageReference Include="VirtoCommerce.Platform.Data" Version="3.1039.19" />
-    <PackageReference Include="VirtoCommerce.Platform.Security" Version="3.1039.19" />
+    <PackageReference Include="VirtoCommerce.Platform.Data" Version="3.1039.26" />
+    <PackageReference Include="VirtoCommerce.Platform.Security" Version="3.1039.26" />
     <!-- Override vulnerable transitive version from Hangfire.MySqlStorage via VirtoCommerce.ContentModule.Data (GHSA-473q-m89c-ghf8) -->
     <PackageReference Include="MySqlConnector" Version="2.6.2" />
   </ItemGroup>
