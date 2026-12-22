@@ -7,6 +7,8 @@
     <PackageReference Include="VirtoCommerce.ContentModule.Data" Version="3.1006.0" />
     <PackageReference Include="VirtoCommerce.Platform.Data" Version="3.1113.0" />
     <PackageReference Include="VirtoCommerce.Platform.Security" Version="3.1113.0" />
+    <!-- Transitive override: ContentModule.Data brings YamlDotNet 16.3.0 (CVE-2026-142212, GHSA-r5w3-c3gf-w53h). -->
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\VirtoCommerce.PageBuilderModule.Core\VirtoCommerce.PageBuilderModule.Core.csproj" />
